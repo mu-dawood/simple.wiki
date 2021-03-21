@@ -5,12 +5,6 @@ simplify your code with ready extension
 ## [String extensions](/String-extensions)
 ## [Boolean extentions](Boolean-extentions)
 
-## Color extentions
-* lighten
-* darken
-```dart
-   Colors.black.lighten(0.5);
-```
 
 ## Context extentions
 * getFlexibleSpaceBarPercent
