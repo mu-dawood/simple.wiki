@@ -1,14 +1,59 @@
 # String extensions
 
 * toTimeOfDay
+```dart
+  print("text".toTimeOfDay()); \\null
+  print("19:16".toTimeOfDay()); \\TimeOfDay(hour: 19, minute: 16)
+  print("7:16 pm".toTimeOfDay()); \\ TimeOfDay(hour: 19, minute: 16)
+```
 * englishToArabicNumbers
+```dart
+  print("number 123".englishToArabicNumbers()); \\ number ١٢٣
+```
 * arabicToEnglishNumbers
+```dart
+  print("number ١٢٣".arabicToEnglishNumbers()); \\ number 123
+```
 * isDouble
+```dart
+  print("123.0".isDouble); \\ true
+  print("123".isDouble); \\ true
+  print("123s".isDouble); \\ false
+```
 * isTimeOfDay
+```dart
+  print("text".isTimeOfDay); \\ false
+  print("19:16".isTimeOfDay); \\ true
+  print("7:16 pm".isTimeOfDay); \\ true
+```
 * isDate
+```dart
+  print("text".isDate); \\ false
+  print("01/03/2000".isDate); \\ true
+```
+
 * isNullOrEmptyOrWhiteSpace
+```dart
+  print("text".isNullOrEmptyOrWhiteSpace); \\ false
+  print("".isNullOrEmptyOrWhiteSpace); \\ true
+  print(" ".isNullOrEmptyOrWhiteSpace); \\ true
+  print(null.isNullOrEmptyOrWhiteSpace); \\ true
+```
 * isNullOrEmpty
+```dart
+  print("text".isNullOrEmpty); \\ false
+  print("".isNullOrEmpty); \\ true
+  print(" ".isNullOrEmpty); \\ false
+  print(null.isNullOrEmpty); \\ true
+```
 * isLocaleEgyptianPhone
+```dart
+  print("01555555555".isLocaleEgyptianPhone); \\ true
+  print("1555555555".isLocaleEgyptianPhone); \\ true
+  print("201555555555".isLocaleEgyptianPhone); \\ false
+  print("05555555555".isLocaleEgyptianPhone); \\ false
+  print("text".isLocaleEgyptianPhone); \\ false
+```
 * isInternationalEgyptianPhone
 * isLocaleKsaPhone
 * isInternationalKsaPhone
