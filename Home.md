@@ -3,10 +3,10 @@
 simplify your code with ready extension
 
 ## Boolean extentions
-1. onTrue
-1. onTrueOrNull
-1. onFalseOrNull
-1. onFalse
+*  onTrue
+* onTrueOrNull
+* onFalseOrNull
+* onFalse
 ```dart
     final v = true;
     var res1 = v.onTrue("1"); // will return 1;
@@ -19,14 +19,14 @@ simplify your code with ready extension
     );
 ```
 ## Color extentions
-1. lighten
-2. darken
+* lighten
+* darken
 ```dart
    Colors.black.lighten(0.5);
 ```
 
 ## Context extentions
-1. getFlexibleSpaceBarPercent
+* getFlexibleSpaceBarPercent
 ```dart
   SliverAppBar(
     flexibleSpace: Builder(
@@ -38,13 +38,13 @@ simplify your code with ready extension
     ),
   );
 ```
-2. bodyText1 ... subtitle2
+* bodyText1 ... subtitle2
 ```dart
    Text("text", style: context.subtitle1);
 ```
 
 ## double extentions
-1. format
+* format
 ```dart
    print(15.0.format()); // 15
    print(15.5.format()); // 15.50
@@ -52,7 +52,7 @@ simplify your code with ready extension
 ```
 
 ## duration extentions
-1. format
+* format
 ```dart
    print(Duration(hours: 16767).format()); // one year & 11 months
    //you can also pass your own formatter or one of ready formatters 
@@ -61,11 +61,17 @@ simplify your code with ready extension
 ```
 
 ## Iterable extentions
-1. firstOrDefault
-2. lastOrDefault
+* firstOrDefault
+* lastOrDefault
 ```dart
    var list = [DateTime(2000), DateTime(2001), DateTime(2002)];
    print(list.firstOrDefault()); // 2000
    print(list.firstOrDefault((i) => i.year == 2001)); // 2001
    print(list.firstOrDefault((i) => i.year == 2005)); //null
 ```
+
+## Timer extentions
+* onActive
+* onActiveOrNull
+* onActiveOrNull
+* onActiveOrNull
