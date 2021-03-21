@@ -4,21 +4,9 @@ simplify your code with ready extension
 
 ## [String extensions](/String-extensions)
 ## [Boolean extentions](Boolean-extentions)
+## [Color extentions](Color-extentions)
 
 
-## Context extentions
-* getFlexibleSpaceBarPercent
-```dart
-  SliverAppBar(
-    flexibleSpace: Builder(
-      builder: (BuildContext context) {
-        return Opacity(
-          opacity: context.getFlexibleSpaceBarPercent(),
-        );
-      },
-    ),
-  );
-```
 * bodyText1 ... subtitle2
 ```dart
    Text("text", style: context.subtitle1);
