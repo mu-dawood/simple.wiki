@@ -50,3 +50,12 @@ simplify your code with ready extension
    print(15.5.format()); // 15.50
    print(15.5.format(" sar")); // 15.50 sar
 ```
+
+## duration extentions
+1. format
+```dart
+   print(Duration(hours: 16767).format()); // one year & 11 months
+   //you can also pass your own formatter or one of ready formatters 
+   print(Duration(hours: 16767).format(formatter:ArabicEnglishDurationFormatter()))); // one year & 11 months
+   // to create your own formatter implement `DurationFormatter`
+```
