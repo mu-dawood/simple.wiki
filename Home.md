@@ -2,6 +2,7 @@
 
 simplify your code with ready extension
 
+## [String extensions](/String-extensions)
 ## Boolean extentions
 *  onTrue
 * onTrueOrNull
