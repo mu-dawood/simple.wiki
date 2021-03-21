@@ -1,0 +1,44 @@
+# simple
+
+simplify your code with ready extension
+
+## Boolean extentions
+1. onTrue
+1. onTrueOrNull
+1. onFalseOrNull
+1. onFalse
+```dart
+    final v = true;
+    var res1 = v.onTrue("1"); // will return 1;
+    var re2 = v.onFalse("1", "2"); // will return 2;
+    
+    InkWell(
+      onTap: v.onTrue(() {
+        print("1"); //this will be 
+      }),
+    );
+```
+## Color extentions
+1. lighten
+2. darken
+```dart
+   Colors.black.lighten(0.5);
+```
+
+## Context extentions
+1. getFlexibleSpaceBarPercent
+```dart
+  SliverAppBar(
+    flexibleSpace: Builder(
+      builder: (BuildContext context) {
+        return Opacity(
+          opacity: context.getFlexibleSpaceBarPercent(),
+        );
+      },
+    ),
+  );
+```
+2. bodyText1 ... subtitle2
+```dart
+   Text("text", style: context.subtitle1);
+```
