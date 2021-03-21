@@ -2,7 +2,7 @@
 
 simplify your code with ready extension
 
-## [String extensions](String extensions)
+## [String extensions](String-extensions)
 ## [Boolean extentions](Booleanextentions)
 ## [Color extentions](Colorextentions)
 ## [Context extentions](Context extentions)
