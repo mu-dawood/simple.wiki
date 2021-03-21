@@ -9,11 +9,4 @@ simplify your code with ready extension
 ## [double extentions](/double-extentions)
 ## [duration extentions](duration-extentions)
 ## [Iterable extentions](/Iterable-extentions)
-
-
-
-## Timer extentions
-* onActive
-* onActiveOrNull
-* onActiveOrNull
-* onActiveOrNull
+## [Timer extentions](Timer-extentions)
