@@ -11,3 +11,7 @@
     ),
   );
 ```
+* bodyText1 ... subtitle2
+```dart
+   Text("text", style: context.subtitle1);
+```
