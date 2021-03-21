@@ -59,3 +59,13 @@ simplify your code with ready extension
    print(Duration(hours: 16767).format(formatter:ArabicEnglishDurationFormatter()))); // one year & 11 months
    // to create your own formatter implement `DurationFormatter`
 ```
+
+## Iterable extentions
+1. firstOrDefault
+2. lastOrDefault
+```dart
+   var list = [DateTime(2000), DateTime(2001), DateTime(2002)];
+   print(list.firstOrDefault()); // 2000
+   print(list.firstOrDefault((i) => i.year == 2001)); // 2001
+   print(list.firstOrDefault((i) => i.year == 2005)); //null
+```
