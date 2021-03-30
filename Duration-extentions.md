@@ -8,7 +8,7 @@
 ```
 
 * localeFormat
-to use this extension you have to add `SimpleLocalizations.delegate` in your `localizationsDelegates`
+> to use this extension you have to add `SimpleLocalizations.delegate` in your `localizationsDelegates`
 ```dart
     import 'gen_l10n/simple_localizations.dart';
 
