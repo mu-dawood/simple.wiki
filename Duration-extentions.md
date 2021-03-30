@@ -10,15 +10,13 @@
 * localeFormat
 > to use this extension you have to add `SimpleLocalizations.delegate` in your `localizationsDelegates`
 ```dart
-    import 'gen_l10n/simple_localizations.dart';
-
    return MaterialApp(
-    localizationsDelegates: [
-       SimpleLocalizations.delegate,
-       ...other delegates
+     localizationsDelegates: [
+        SimpleLocalizations.delegate,
+        ...other delegates
      ],
-    supportedLocales: SimpleLocalizations.supportedLocales,
-    home: MyApplicationHome(),
+     supportedLocales: SimpleLocalizations.supportedLocales,
+     home: MyApplicationHome(),
    );
 ```
 no you can use it
