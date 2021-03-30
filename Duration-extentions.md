@@ -12,8 +12,11 @@
 ```dart
     import 'gen_l10n/simple_localizations.dart';
 
-    return MaterialApp(
-    localizationsDelegates: SimpleLocalizations.localizationsDelegates,
+   return MaterialApp(
+    localizationsDelegates: [
+       SimpleLocalizations.delegate,
+       ...other delegates
+     ],
     supportedLocales: SimpleLocalizations.supportedLocales,
     home: MyApplicationHome(),
    );
