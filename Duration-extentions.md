@@ -7,7 +7,7 @@
    // to create your own formatter implement `DurationFormatter`
 ```
 
-* localeFormat
+* formatWith
 > to use this extension you have to add `SimpleLocalizations.delegate` in your `localizationsDelegates`
 ```dart
    return MaterialApp(
@@ -21,8 +21,8 @@
 ```
 no you can use it
 ```dart
-   print(Duration(hours: 16767).localeFormat(context)); // one year and 11 months if your locale is english
-   print(Duration(hours: 16767).localeFormat(context)); // عام واحد و١١ شهر if your locale is arabic
+   print(Duration(hours: 16767).formatWith(context)); // one year and 11 months if your locale is english
+   print(Duration(hours: 16767).formatWith(context)); // عام واحد و١١ شهر if your locale is arabic
 ```
 * countDownMicroseconds 
 * countDownMilliseconds
