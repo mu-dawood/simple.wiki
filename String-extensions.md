@@ -83,3 +83,6 @@
   print("01555555555".isInternationalKsaPhone); \\ false
   print("text".isInternationalKsaPhone); \\ false
 ```
+
+* toTextWidget
+converts string to text widget
