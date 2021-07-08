@@ -5,7 +5,7 @@
     flexibleSpace: Builder(
       builder: (BuildContext context) {
         return Opacity(
-          opacity: context.getFlexibleSpaceBarPercent(),
+          opacity: context.appBarExpansionPercent,
         );
       },
     ),
